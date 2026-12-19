@@ -12,6 +12,7 @@
 | XSS Game | [https://xss-game.appspot.com/](https://xss-game.appspot.com/) | Google的XSS学习游戏（6关卡） |
 | Prompt.ml | [http://prompt.ml/](http://prompt.ml/) | XSS挑战平台 |
 | Alert(1) to win | [https://alf.nu/alert1](https://alf.nu/alert1) | XSS挑战游戏 |
+| es-chromium | [https://eyalsec.com/tools/es-chromium](https://eyalsec.com/tools/es-chromium) | 在线 DOM XSS 扫描，显示 URL 数据到达 HTML 或脚本的位置（仅限获授权页面） |
 
 ### XSS Payload资源
 
